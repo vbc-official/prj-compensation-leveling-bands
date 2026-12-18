@@ -1,0 +1,17 @@
+{
+  "name": "prj-compensation-leveling-bands",
+  "displayName": "Designing Transparent Career Ladders, Leveling, and Salary Bands (Thiết kế lộ trình nghề nghiệp, phân bậc Leveling và dải lương minh bạch)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/prj-compensation-leveling-bands",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Designing Transparent Career Ladders, Leveling, and Salary Bands | Thiết kế lộ trình nghề nghiệp, phân bậc Leveling và dải lương minh bạch - Xây dựng khung năng lực tách biệt hai nhánh",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply prj-compensation-leveling-bands (Thiết kế lộ trình nghề nghiệp, phân bậc Leveling và dải lương minh bạch) to my current task",
+    "Validate inputs and checklist for prj-compensation-leveling-bands"
+  ]
+}
